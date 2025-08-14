@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://cd8k0lbtsnt87"]
+
+[ext_resource type="AudioStream" uid="uid://cptbqkwt4vuuy" path="res://music/3-07. The Village Without Memories.mp3" id="1_a7asj"]
+
+[node name="music" type="AudioStreamPlayer"]
+stream = ExtResource("1_a7asj")
+volume_db = -20.0
+autoplay = true
+bus = &"music"
+parameters/looping = true
